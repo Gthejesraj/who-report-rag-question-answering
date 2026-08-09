@@ -17,7 +17,7 @@ The notebook builds a RAG pipeline over a PDF document. It extracts text chunks,
 
 ## Results
 
-The notebook output references a baseline configuration score of `0.40237` and generated answers for 14 questions. It also validates answer lengths and figure coverage before saving the submission.
+The recorded lab run referenced a baseline configuration score of `0.40237` and generated answers for 14 questions. It also validates answer lengths and figure coverage before saving the submission.
 
 ## Project Structure
 
