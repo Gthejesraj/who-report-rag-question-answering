@@ -1,0 +1,9 @@
+pdfplumber
+pdf2image
+sentence-transformers
+rank-bm25
+openai
+tqdm
+numpy
+pandas
+jupyter

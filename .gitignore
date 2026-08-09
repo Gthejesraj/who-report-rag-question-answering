@@ -1,0 +1,14 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env
+WHO_document.pdf
+266_lab2_questions.csv
+page_images/
+submission.csv
+*.zip
+wandb/
